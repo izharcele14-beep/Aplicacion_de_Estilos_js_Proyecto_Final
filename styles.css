@@ -354,6 +354,8 @@ body.foro main > section:first-of-type p {
 body.foro main > section:first-of-type button {
   grid-column: 2;
   grid-row: 1 / span 2;
+  background-color: #dc2626;
+  border-color: #dc2626;
 }
 
 /* Filtros de lenguaje (botones tipo píldora) */
